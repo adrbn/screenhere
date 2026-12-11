@@ -1,11 +1,7 @@
 name: Windows
 
 on:
-  push:
-    branches: [main]
-    paths: ['windows/**', '.github/workflows/windows.yml']
-  pull_request:
-    paths: ['windows/**', '.github/workflows/windows.yml']
+  # Quota gratuit de GitHub Actions (2 000 min/mois, aucun budget) : à la main ou à la publication d'une release (11/12/2026).
   release:
     types: [published]
   workflow_dispatch:

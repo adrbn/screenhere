@@ -1,11 +1,8 @@
 name: macOS
 
 on:
-  push:
-    branches: [main]
-    paths: ['Sources/**', 'Tests/**', 'Package.swift', 'Package.resolved', '.github/workflows/macos.yml']
-  pull_request:
-    paths: ['Sources/**', 'Tests/**', 'Package.swift', 'Package.resolved', '.github/workflows/macos.yml']
+  # Quota gratuit de GitHub Actions (2 000 min/mois, aucun budget) : lancement à la main seulement (11/12/2026).
+  workflow_dispatch:
 
 permissions:
   contents: read
